@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#FFFFFF"/>
+  <ellipse cx="200" cy="336" rx="145" ry="16" fill="#0F172A" fill-opacity="0.08"/>
+  <!-- Left Can: Tuna Blue -->
+  <rect x="58" y="180" width="96" height="132" rx="10" fill="#38BDF8"/>
+  <rect x="58" y="204" width="96" height="78" fill="#E0F2FE"/>
+  <ellipse cx="106" cy="180" rx="48" ry="11" fill="#CBD5E1" stroke="#94A3B8" stroke-width="3"/>
+  <ellipse cx="106" cy="312" rx="48" ry="10" fill="#0284C7"/>
+  <text x="106" y="238" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="900" font-size="17" fill="#0369A1">Life Cat</text>
+  <text x="106" y="258" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="11" fill="#0284C7">TUNA • 400g</text>
+  <!-- Right Can: Chicken Gold -->
+  <rect x="246" y="180" width="96" height="132" rx="10" fill="#FBBF24"/>
+  <rect x="246" y="204" width="96" height="78" fill="#FEF3C7"/>
+  <ellipse cx="294" cy="180" rx="48" ry="11" fill="#CBD5E1" stroke="#94A3B8" stroke-width="3"/>
+  <ellipse cx="294" cy="312" rx="48" ry="10" fill="#D97706"/>
+  <text x="294" y="238" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="900" font-size="17" fill="#B45309">Life Cat</text>
+  <text x="294" y="258" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="11" fill="#D97706">CHICKEN • 400g</text>
+  <!-- Center Front Can: Salmon Pink -->
+  <rect x="144" y="152" width="112" height="168" rx="12" fill="#FB7185"/>
+  <rect x="144" y="182" width="112" height="102" fill="#FFE4E6"/>
+  <ellipse cx="200" cy="152" rx="56" ry="13" fill="#E2E8F0" stroke="#94A3B8" stroke-width="3"/>
+  <ellipse cx="200" cy="152" rx="42" ry="8" stroke="#CBD5E1" stroke-width="2"/>
+  <ellipse cx="200" cy="320" rx="56" ry="12" fill="#E11D48"/>
+  <text x="200" y="226" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="900" font-size="22" fill="#BE123C">Life Cat</text>
+  <rect x="164" y="238" width="72" height="20" rx="10" fill="#F43F5E"/>
+  <text x="200" y="252" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="11" fill="#FFFFFF">SALMON</text>
+  <text x="200" y="274" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="10" fill="#9F1239">GRAIN FREE • 400g</text>
+</svg>

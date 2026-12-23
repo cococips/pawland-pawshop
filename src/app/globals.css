@@ -2,25 +2,77 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #111827;
+
+  /* Pawland Figma Design System Tokens (Node 144:52) */
+  --color-brand-blue: #1250b5;
+  --color-brand-blue-dark: #0c3b8a;
+  --color-bg-navy-bar: #0a1d42;
+  --color-brand-orange: #ff6b00;
+  --color-brand-orange-dark: #d94e00;
+  --color-brand-orange-text: #cc4b00;
+  --color-bg-blue-soft: #ebf3ff;
+  --color-bg-orange-soft: #fff1e6;
+  --color-bg-canvas: #ffffff;
+  --color-text-primary: #111827;
+  --color-text-secondary: #4b5563;
+  --color-text-muted: #6b7280;
+  --color-text-inverse: #ffffff;
+  --color-border-subtle: #e5e7eb;
+  --color-border-blue: #1250b5;
+  --radius-banner: 12px;
+  --radius-card: 8px;
 }
 
 @theme inline {
+  --breakpoint-xs: 30rem;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-paw-blue: var(--color-brand-blue);
+  --color-paw-blue-dark: var(--color-brand-blue-dark);
+  --color-paw-navy: var(--color-bg-navy-bar);
+  --color-paw-orange: var(--color-brand-orange);
+  --color-paw-orange-dark: var(--color-brand-orange-dark);
+  --color-paw-orange-text: var(--color-brand-orange-text);
+  --color-paw-blue-soft: var(--color-bg-blue-soft);
+  --color-paw-orange-soft: var(--color-bg-orange-soft);
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-baloo), var(--font-plus-jakarta), cursive, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  color-scheme: light;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-bg-canvas);
+  color: var(--color-text-primary);
+  font-family: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Subtle custom scrollbar for horizontal tracks */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes paw-badge-pop {
+  0% {
+    transform: scale(0.85);
+  }
+  50% {
+    transform: scale(1.24);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.animate-badge-pop {
+  animation: paw-badge-pop 340ms cubic-bezier(0.22, 1, 0.36, 1);
 }

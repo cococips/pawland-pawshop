@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#FFFFFF"/>
+  <ellipse cx="200" cy="345" rx="85" ry="14" fill="#0F172A" fill-opacity="0.1"/>
+  <defs>
+    <radialGradient id="kongTier1" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#FCA5A5"/>
+      <stop offset="28%" stop-color="#EF4444"/>
+      <stop offset="75%" stop-color="#DC2626"/>
+      <stop offset="100%" stop-color="#7F1D1D"/>
+    </radialGradient>
+  </defs>
+  <!-- Bottom Large Tier -->
+  <ellipse cx="200" cy="278" rx="76" ry="56" fill="url(#kongTier1)"/>
+  <!-- Middle Medium Tier -->
+  <ellipse cx="200" cy="192" rx="60" ry="44" fill="url(#kongTier1)"/>
+  <!-- Top Small Tier -->
+  <ellipse cx="200" cy="118" rx="40" ry="34" fill="url(#kongTier1)"/>
+  <!-- Top Knob -->
+  <ellipse cx="200" cy="80" rx="18" ry="14" fill="url(#kongTier1)"/>
+  <!-- Gloss Highlights -->
+  <ellipse cx="174" cy="108" rx="10" ry="6" transform="rotate(-25 174 108)" fill="#FFFFFF" fill-opacity="0.45"/>
+  <ellipse cx="164" cy="178" rx="14" ry="8" transform="rotate(-25 164 178)" fill="#FFFFFF" fill-opacity="0.4"/>
+  <ellipse cx="154" cy="262" rx="18" ry="10" transform="rotate(-25 154 262)" fill="#FFFFFF" fill-opacity="0.38"/>
+</svg>

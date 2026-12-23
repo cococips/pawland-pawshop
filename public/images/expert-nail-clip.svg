@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" fill="none">
+  <rect width="480" height="360" fill="#EFF6FF"/>
+  <circle cx="380" cy="70" r="110" fill="#DBEAFE"/>
+  <circle cx="90" cy="300" r="95" fill="#FFEDD5"/>
+  <!-- Soft Cat Paw -->
+  <path d="M70 230C120 190 175 168 216 176C244 182 258 206 248 232C238 258 190 276 112 292L70 230Z" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="4"/>
+  <ellipse cx="222" cy="192" rx="14" ry="10" fill="#FDA4AF"/>
+  <ellipse cx="232" cy="212" rx="14" ry="10" fill="#FDA4AF"/>
+  <ellipse cx="224" cy="232" rx="13" ry="9" fill="#FDA4AF"/>
+  <ellipse cx="194" cy="214" rx="18" ry="22" fill="#FB7185" fill-opacity="0.7"/>
+  <!-- Translucent Nail Tip with Safe Quick Guide -->
+  <path d="M248 208Q268 210 272 220Q262 224 248 218Z" fill="#F8FAFC" stroke="#94A3B8" stroke-width="2"/>
+  <path d="M248 210Q257 211 259 216Q254 218 248 215Z" fill="#FB7185"/>
+  <!-- Dashed Safe Cut Line -->
+  <line x1="265" y1="184" x2="265" y2="244" stroke="#16A34A" stroke-width="2.5" stroke-dasharray="5 4"/>
+  <!-- Safety Ergonomic Nail Clipper -->
+  <path d="M274 206L302 188L310 202L276 220Z" fill="#CBD5E1" stroke="#64748B" stroke-width="2.5"/>
+  <path d="M274 222L306 238L314 224L276 212Z" fill="#CBD5E1" stroke="#64748B" stroke-width="2.5"/>
+  <rect x="300" y="168" width="110" height="24" rx="12" transform="rotate(-14 300 168)" fill="#1250B5"/>
+  <rect x="304" y="226" width="110" height="24" rx="12" transform="rotate(14 304 226)" fill="#FF6B00"/>
+  <circle cx="294" cy="214" r="6" fill="#334155"/>
+</svg>

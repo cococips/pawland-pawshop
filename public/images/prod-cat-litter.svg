@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#FFFFFF"/>
+  <ellipse cx="205" cy="344" rx="145" ry="14" fill="#0F172A" fill-opacity="0.08"/>
+  <!-- Tofu Litter Bag -->
+  <path d="M82 88C82 80 88 74 96 74H208C216 74 222 80 222 88L228 326C228 333 222 338 215 338H89C82 338 76 333 76 326L82 88Z" fill="#0284C7"/>
+  <path d="M82 140H224L226 270H78L82 140Z" fill="#E0F2FE"/>
+  <circle cx="152" cy="112" r="14" fill="#38BDF8"/>
+  <text x="152" y="182" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="900" font-size="22" fill="#0369A1">TOFU</text>
+  <text x="152" y="206" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="16" fill="#0284C7">CAT LITTER</text>
+  <rect x="108" y="220" width="88" height="22" rx="11" fill="#0D9488"/>
+  <text x="152" y="235" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="11" fill="#FFFFFF">ANTI-ODOR 7L</text>
+  <!-- Sleek Litter Box in front right -->
+  <path d="M188 266H334L320 334C318 340 312 344 305 344H217C210 344 204 340 202 334L188 266Z" fill="#1D4ED8"/>
+  <ellipse cx="261" cy="266" rx="76" ry="18" fill="#DBEAFE" stroke="#3B82F6" stroke-width="6"/>
+  <ellipse cx="261" cy="268" rx="60" ry="11" fill="#F1F5F9"/>
+  <!-- Litter Scoop -->
+  <rect x="306" y="212" width="10" height="44" rx="5" transform="rotate(18 306 212)" fill="#F97316"/>
+  <rect x="288" y="244" width="28" height="22" rx="6" transform="rotate(18 288 244)" fill="#FB923C"/>
+</svg>

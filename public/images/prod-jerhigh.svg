@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#FFFFFF"/>
+  <ellipse cx="200" cy="344" rx="96" ry="12" fill="#0F172A" fill-opacity="0.08"/>
+  <defs>
+    <linearGradient id="jhRed" x1="115" y1="64" x2="285" y2="336" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EF4444"/>
+      <stop offset="50%" stop-color="#DC2626"/>
+      <stop offset="100%" stop-color="#991B1B"/>
+    </linearGradient>
+  </defs>
+  <path d="M122 76C122 68 128 62 136 62H264C272 62 278 68 278 76L286 324C286 332 280 338 272 338H128C120 338 114 332 114 324L122 76Z" fill="url(#jhRed)"/>
+  <rect x="121" y="80" width="158" height="6" fill="#FCA5A5" fill-opacity="0.5"/>
+  <path d="M130 62H154L146 338H124L130 62Z" fill="#FFFFFF" fill-opacity="0.12"/>
+  <rect x="136" y="106" width="128" height="44" rx="12" fill="#FFFFFF"/>
+  <text x="200" y="135" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="900" font-size="25" fill="#B91C1C">JerHigh</text>
+  <text x="200" y="172" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="13" fill="#FEF08A" letter-spacing="1">CHICKEN STRIPS</text>
+  <!-- Clear window showing chicken jerky strips -->
+  <rect x="142" y="192" width="116" height="96" rx="16" fill="#FEF3C7" stroke="#FDE047" stroke-width="4"/>
+  <rect x="156" y="206" width="16" height="70" rx="8" transform="rotate(-6 156 206)" fill="#D97706"/>
+  <rect x="178" y="204" width="17" height="72" rx="8" transform="rotate(3 178 204)" fill="#B45309"/>
+  <rect x="202" y="205" width="16" height="70" rx="8" transform="rotate(-3 202 205)" fill="#D97706"/>
+  <rect x="224" y="207" width="16" height="68" rx="8" transform="rotate(6 224 207)" fill="#92400E"/>
+  <rect x="150" y="302" width="100" height="20" rx="10" fill="#7F1D1D"/>
+  <text x="200" y="316" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="11" fill="#FFFFFF">100% REAL CHICKEN • 70g</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#FFFFFF"/>
+  <ellipse cx="200" cy="344" rx="112" ry="13" fill="#0F172A" fill-opacity="0.09"/>
+  <!-- Pedigree Golden Bag -->
+  <path d="M112 68C112 60 118 54 126 54H274C282 54 288 60 288 68L296 326C296 333 290 339 282 339H118C110 339 104 333 104 326L112 68Z" fill="#FACC15"/>
+  <path d="M112 68C112 60 118 54 126 54H274C282 54 288 60 288 68V96H110L112 68Z" fill="#EAB308"/>
+  <rect x="130" y="108" width="140" height="46" rx="23" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="4"/>
+  <text x="200" y="138" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="900" font-size="22" fill="#FFFFFF">PEDIGREE</text>
+  <rect x="136" y="170" width="128" height="28" rx="8" fill="#DC2626"/>
+  <text x="200" y="189" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="12" fill="#FFFFFF">BEEF &amp; VEGETABLES</text>
+  <!-- Kibble & Veggies Bowl -->
+  <ellipse cx="200" cy="266" rx="48" ry="20" fill="#78350F" stroke="#FFFFFF" stroke-width="4"/>
+  <circle cx="186" cy="262" r="5" fill="#16A34A"/>
+  <circle cx="202" cy="260" r="5" fill="#EA580C"/>
+  <circle cx="215" cy="265" r="5" fill="#16A34A"/>
+  <path d="M152 266C156 290 174 298 200 298C226 298 244 290 248 266H152Z" fill="#1D4ED8"/>
+  <text x="200" y="322" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="12" fill="#713F12">ADULT COMPLETE • 3kg / 10kg</text>
+</svg>

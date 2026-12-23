@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#FFFFFF"/>
+  <ellipse cx="200" cy="344" rx="106" ry="13" fill="#0F172A" fill-opacity="0.08"/>
+  <!-- Royal Canin Indoor 27 Clean Clinical White & Teal Bag -->
+  <path d="M116 68C116 60 122 54 130 54H270C278 54 284 60 284 68L292 326C292 333 286 339 278 339H122C114 339 108 333 108 326L116 68Z" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="3"/>
+  <!-- Red Crown Emblem -->
+  <circle cx="200" cy="96" r="6" fill="#DC2626"/>
+  <circle cx="186" cy="100" r="5" fill="#DC2626"/>
+  <circle cx="214" cy="100" r="5" fill="#DC2626"/>
+  <rect x="136" y="114" width="128" height="22" rx="4" fill="#DC2626"/>
+  <text x="200" y="129" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="900" font-size="13" fill="#FFFFFF" letter-spacing="1.5">ROYAL CANIN</text>
+  <!-- Teal Band -->
+  <rect x="111" y="216" width="178" height="72" fill="#0D9488"/>
+  <text x="200" y="246" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="900" font-size="22" fill="#FFFFFF">INDOOR 27</text>
+  <text x="200" y="268" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="600" font-size="11" fill="#CCFBF1">FELINE HEALTH NUTRITION</text>
+  <!-- Sleek Cat Silhouette -->
+  <path d="M186 196C186 176 194 162 204 162C212 162 216 174 216 196H186Z" fill="#94A3B8"/>
+  <circle cx="202" cy="156" r="10" fill="#94A3B8"/>
+  <text x="200" y="316" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="11" fill="#64748B">ADULT CAT 1-7 YEARS • 2kg</text>
+</svg>

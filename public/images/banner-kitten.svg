@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#FFF7ED"/>
+  <circle cx="200" cy="200" r="164" fill="#FFEDD5"/>
+  <!-- Cute Fluffy White Kitten Illustration -->
+  <ellipse cx="200" cy="330" rx="110" ry="16" fill="#EA580C" fill-opacity="0.12"/>
+  <!-- Kitten Ears -->
+  <path d="M132 146L144 84L188 122Z" fill="#FFFFFF" stroke="#FED7AA" stroke-width="4"/>
+  <path d="M142 136L149 98L176 122Z" fill="#FDBA74"/>
+  <path d="M268 146L256 84L212 122Z" fill="#FFFFFF" stroke="#FED7AA" stroke-width="4"/>
+  <path d="M258 136L251 98L224 122Z" fill="#FDBA74"/>
+  <!-- Kitten Body & Head -->
+  <ellipse cx="200" cy="260" rx="74" ry="64" fill="#FFFFFF"/>
+  <circle cx="200" cy="172" r="68" fill="#FFFFFF"/>
+  <!-- Big Sparkling Blue Eyes -->
+  <circle cx="174" cy="168" r="12" fill="#1E3A8A"/>
+  <circle cx="170" cy="164" r="4" fill="#FFFFFF"/>
+  <circle cx="226" cy="168" r="12" fill="#1E3A8A"/>
+  <circle cx="222" cy="164" r="4" fill="#FFFFFF"/>
+  <!-- Cute Pink Nose & Whiskers -->
+  <polygon points="200,182 193,190 207,190" fill="#FB7185"/>
+  <path d="M192 196Q200 204 208 196" stroke="#9A3412" stroke-width="3" stroke-linecap="round"/>
+  <line x1="124" y1="178" x2="152" y2="182" stroke="#CBD5E1" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="122" y1="190" x2="152" y2="190" stroke="#CBD5E1" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="276" y1="178" x2="248" y2="182" stroke="#CBD5E1" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="278" y1="190" x2="248" y2="190" stroke="#CBD5E1" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Warm Orange Kitten Bowl in Front -->
+  <ellipse cx="256" cy="306" rx="54" ry="16" fill="#FED7AA" stroke="#F97316" stroke-width="4"/>
+  <circle cx="242" cy="304" r="5" fill="#9A3412"/>
+  <circle cx="255" cy="302" r="5" fill="#7C2D12"/>
+  <circle cx="268" cy="305" r="5" fill="#9A3412"/>
+  <path d="M202 306C206 328 228 336 256 336C284 336 306 328 310 306H202Z" fill="#FF6B00"/>
+</svg>

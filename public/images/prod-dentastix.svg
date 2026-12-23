@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#FFFFFF"/>
+  <ellipse cx="200" cy="344" rx="115" ry="13" fill="#0F172A" fill-opacity="0.08"/>
+  <!-- Yellow & Green Dentastix Pouch -->
+  <path d="M104 78C104 70 110 64 118 64H246C254 64 260 70 260 78L268 324C268 331 262 337 254 337H110C102 337 96 331 96 324L104 78Z" fill="#FACC15"/>
+  <path d="M102 184H263L268 324C268 331 262 337 254 337H110C102 337 96 331 96 324L102 184Z" fill="#15803D"/>
+  <rect x="116" y="108" width="132" height="42" rx="10" fill="#1D4ED8"/>
+  <text x="182" y="135" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="900" font-size="20" fill="#FFFFFF">DENTASTIX</text>
+  <text x="182" y="226" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="14" fill="#FEF08A">DAILY ORAL CARE</text>
+  <text x="182" y="248" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="12" fill="#DCFCE7">MEDIUM DOG • 7 STICKS</text>
+  <!-- Two X-shaped Dental Chew Sticks in foreground -->
+  <rect x="256" y="196" width="22" height="138" rx="8" transform="rotate(14 256 196)" fill="#B45309"/>
+  <rect x="262" y="200" width="8" height="130" rx="4" transform="rotate(14 262 200)" fill="#D97706"/>
+  <rect x="288" y="208" width="22" height="132" rx="8" transform="rotate(24 288 208)" fill="#92400E"/>
+  <rect x="294" y="212" width="8" height="124" rx="4" transform="rotate(24 294 212)" fill="#B45309"/>
+</svg>
