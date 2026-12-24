@@ -84,9 +84,9 @@ export default function PromoPageView() {
   }, [budgetCap]);
 
   return (
-    <div className="mx-auto w-full max-w-[1440px] px-4 sm:px-6 py-5 sm:py-7">
+    <div className="mx-auto w-full max-w-[1440px] px-3.5 sm:px-6 py-4 sm:py-7">
       {/* Breadcrumb */}
-      <nav aria-label="Breadcrumb" className="mb-4 flex items-center gap-1.5 text-[12.5px]">
+      <nav aria-label="Breadcrumb" className="mb-3 sm:mb-4 flex items-center gap-1.5 text-[12px] sm:text-[12.5px]">
         <Link href="/" className="font-semibold text-[#6B7280] hover:text-[#1250B5]">
           Beranda
         </Link>
@@ -95,26 +95,26 @@ export default function PromoPageView() {
       </nav>
 
       {/* Main Tiered Promo Banner */}
-      <section className="mb-7 rounded-[14px] bg-gradient-to-r from-[#FF6B00] via-[#EA580C] to-[#C84300] px-6 py-7 sm:px-11 text-white shadow-md">
-        <div className="flex flex-col xl:flex-row items-center justify-between gap-6">
+      <section className="mb-5 sm:mb-7 rounded-[14px] bg-gradient-to-r from-[#FF6B00] via-[#EA580C] to-[#C84300] px-4 py-5 sm:px-11 sm:py-7 text-white shadow-md">
+        <div className="flex flex-col xl:flex-row items-center justify-between gap-4 sm:gap-6">
           <div className="text-center xl:text-left">
-            <div className="flex flex-wrap items-center justify-center xl:justify-start gap-2.5">
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-white/20 px-3.5 py-1 text-[11px] font-extrabold uppercase tracking-wider">
-                <Flame className="size-3.5" />
-                12.12 PAW FEST SPECIAL
+            <div className="flex flex-wrap items-center justify-center xl:justify-start gap-2">
+              <span className="inline-flex items-center gap-1 rounded-full bg-white/20 px-3 py-0.5 sm:px-3.5 sm:py-1 text-[10px] sm:text-[11px] font-extrabold uppercase tracking-wider">
+                <Flame className="size-3 sm:size-3.5" />
+                12.12 PAW FEST
               </span>
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-[#0A1D42]/90 px-3.5 py-1 text-[11.5px] font-extrabold text-[#FFD3B0]">
-                <Clock className="size-3.5 text-[#FF6B00]" />
-                <span>Berakhir dalam</span>
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-[#0A1D42]/90 px-3 py-0.5 sm:px-3.5 sm:py-1 text-[10.5px] sm:text-[11.5px] font-extrabold text-[#FFD3B0]">
+                <Clock className="size-3 sm:size-3.5 text-[#FF6B00]" />
+                <span>Berakhir</span>
                 <span className="font-mono tracking-wider text-white">
                   {mounted ? `${hours}:${minutes}:${seconds}` : "04:18:52"}
                 </span>
               </span>
             </div>
-            <h1 className="mt-2.5 text-[26px] sm:text-[34px] font-extrabold leading-tight">
+            <h1 className="mt-2 sm:mt-2.5 text-[21px] sm:text-[34px] font-extrabold leading-tight">
               Belanja Banyak, Makin Hemat Hingga 10%
             </h1>
-            <p className="mt-1.5 text-[14px] text-white/90">
+            <p className="mt-1 sm:mt-1.5 text-[12.5px] sm:text-[14px] text-white/90">
               Otomatis memotong subtotal keranjang kamu untuk semua brand di Pawland.
             </p>
           </div>
@@ -213,11 +213,11 @@ export default function PromoPageView() {
               : "Semua Produk Diskon Terbesar"}
           </h2>
 
-          <div className="flex flex-wrap gap-2">
+          <div className="flex overflow-x-auto no-scrollbar sm:flex-wrap gap-2 pb-1 sm:pb-0">
             <button
               type="button"
               onClick={() => setBudgetCap(0)}
-              className={`rounded-full px-4 py-1.5 text-[12px] font-extrabold transition ${
+              className={`shrink-0 rounded-full px-4 py-1.5 text-[12px] font-extrabold transition ${
                 budgetCap === 0
                   ? "bg-[#1250B5] text-white"
                   : "border border-[#E5E7EB] bg-white text-[#4B5563] hover:border-[#1250B5]"
@@ -230,7 +230,7 @@ export default function PromoPageView() {
                 key={tier.id}
                 type="button"
                 onClick={() => setBudgetCap(tier.maxPrice)}
-                className={`rounded-full px-4 py-1.5 text-[12px] font-extrabold transition ${
+                className={`shrink-0 rounded-full px-4 py-1.5 text-[12px] font-extrabold transition ${
                   budgetCap === tier.maxPrice
                     ? "bg-[#FF6B00] text-white shadow-xs"
                     : "border border-[#E5E7EB] bg-white text-[#4B5563] hover:border-[#FF6B00]"
@@ -242,7 +242,7 @@ export default function PromoPageView() {
           </div>
         </div>
 
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 xl:grid-cols-6 gap-3.5 sm:gap-4">
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 xl:grid-cols-6 gap-2.5 sm:gap-4">
           {promoProducts.map((product) => (
             <ProductCard key={product.id} product={product} />
           ))}

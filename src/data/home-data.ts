@@ -60,13 +60,13 @@ export const JABODETABEK_AREAS = [
 ] as const;
 
 export const NAV_ITEMS = [
-  { label: "BERANDA", href: "/" },
-  { label: "ANJING", href: "/anjing" },
-  { label: "KUCING", href: "/kucing" },
-  { label: "KESEHATAN & VITAMIN", href: "/kesehatan" },
-  { label: "BRAND RESMI", href: "/brand" },
-  { label: "PROMO SPESIAL", href: "/promo" },
-  { label: "PRODUK BARU", href: "/produk-baru" },
+  { label: "BERANDA", mobileLabel: "Beranda", href: "/" },
+  { label: "ANJING", mobileLabel: "Anjing", href: "/anjing" },
+  { label: "KUCING", mobileLabel: "Kucing", href: "/kucing" },
+  { label: "KESEHATAN & VITAMIN", mobileLabel: "Kesehatan", href: "/kesehatan" },
+  { label: "PROMO SPESIAL", mobileLabel: "Promo", href: "/promo" },
+  { label: "PRODUK BARU", mobileLabel: "Terbaru", href: "/produk-baru" },
+  { label: "BRAND RESMI", mobileLabel: "Brand", href: "/brand" },
 ] as const;
 
 export const HERO_SLIDES = [

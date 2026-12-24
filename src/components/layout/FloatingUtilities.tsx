@@ -31,18 +31,17 @@ export default function FloatingUtilities() {
   if (!mounted) return null;
 
   const hasCompareDock = compareIds.length > 0;
-  // Lift above Mobile Bottom Nav & Compare Dock gracefully
   const bottomOffsetClass = hasCompareDock
-    ? "bottom-24 lg:bottom-24"
-    : "bottom-20 lg:bottom-6";
+    ? "bottom-36 lg:bottom-24"
+    : "bottom-[72px] lg:bottom-6";
 
   return (
     <div
-      className={`fixed right-4 sm:right-6 z-30 flex flex-col items-end gap-2.5 transition-all ${bottomOffsetClass}`}
+      className={`fixed right-3 sm:right-6 z-30 flex flex-col items-end gap-2 transition-all ${bottomOffsetClass}`}
     >
       {/* Quick-Help Popover Card */}
       {helpOpen && (
-        <div className="mb-1 w-[268px] overflow-hidden rounded-2xl border border-[#E5E7EB] bg-white shadow-2xl">
+        <div className="mb-1 w-[258px] sm:w-[268px] overflow-hidden rounded-2xl border border-[#E5E7EB] bg-white shadow-2xl">
           <div className="flex items-center justify-between bg-[#0A1D42] px-4 py-3 text-white">
             <div className="flex items-center gap-2">
               <Headphones className="size-4 text-[#FF6B00]" />
@@ -131,18 +130,18 @@ export default function FloatingUtilities() {
           type="button"
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
           aria-label="Kembali ke atas"
-          className="flex size-10 items-center justify-center rounded-full border border-[#E5E7EB] bg-white text-[#1250B5] shadow-lg transition hover:-translate-y-0.5 hover:bg-[#1250B5] hover:text-white"
+          className="flex size-9 sm:size-10 items-center justify-center rounded-full border border-[#E5E7EB] bg-white text-[#1250B5] shadow-md transition hover:-translate-y-0.5 hover:bg-[#1250B5] hover:text-white"
         >
-          <ArrowUp className="size-4.5 stroke-[2.4]" />
+          <ArrowUp className="size-4 stroke-[2.4]" />
         </button>
       )}
 
-      {/* Quick Help Floating Bubble */}
+      {/* Compact Blue Help Bubble on Mobile (size-10), Labeled Pill on Tablet/Desktop */}
       <button
         type="button"
         onClick={() => setHelpOpen((prev) => !prev)}
         aria-label="Buka Bantuan Cepat"
-        className="inline-flex items-center gap-2 rounded-full bg-[#1250B5] px-4 py-2.5 text-white shadow-xl ring-2 ring-white transition hover:scale-105 hover:bg-[#0C3B8A]"
+        className="inline-flex size-10 sm:size-auto items-center justify-center gap-2 rounded-full bg-[#1250B5] sm:px-4 sm:py-2.5 text-white shadow-lg ring-2 ring-white/90 transition hover:scale-105 hover:bg-[#0C3B8A]"
       >
         {helpOpen ? (
           <X className="size-4.5" />

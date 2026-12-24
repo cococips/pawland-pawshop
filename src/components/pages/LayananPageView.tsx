@@ -255,9 +255,9 @@ export default function LayananPageView() {
   };
 
   return (
-    <div className="mx-auto w-full max-w-[1440px] px-4 sm:px-6 py-5 sm:py-7">
+    <div className="mx-auto w-full max-w-[1440px] px-3.5 sm:px-6 py-4 sm:py-7">
       {/* Breadcrumb */}
-      <nav aria-label="Breadcrumb" className="mb-4 flex items-center gap-1.5 text-[12.5px]">
+      <nav aria-label="Breadcrumb" className="mb-3 sm:mb-4 flex items-center gap-1.5 text-[12px] sm:text-[12.5px]">
         <Link href="/" className="font-semibold text-[#6B7280] hover:text-[#1250B5]">
           Beranda
         </Link>
@@ -268,45 +268,45 @@ export default function LayananPageView() {
       </nav>
 
       {/* Hero Banner */}
-      <section className="relative mb-9 overflow-hidden rounded-[16px] bg-gradient-to-r from-[#0A1D42] via-[#1250B5] to-[#0C3B8A] px-6 py-8 sm:px-12 sm:py-10 text-white shadow-lg">
+      <section className="relative mb-6 sm:mb-9 overflow-hidden rounded-[14px] sm:rounded-[16px] bg-gradient-to-r from-[#0A1D42] via-[#1250B5] to-[#0C3B8A] px-4 py-5 sm:px-12 sm:py-10 text-white shadow-lg">
         <div
           aria-hidden="true"
           className="pointer-events-none absolute -right-24 -top-28 hidden lg:block size-[420px] rounded-full bg-[#FF6B00]/90"
         />
 
-        <div className="relative z-10 flex flex-col lg:flex-row items-center justify-between gap-8">
+        <div className="relative z-10 flex flex-col lg:flex-row items-center justify-between gap-6 sm:gap-8">
           <div className="max-w-2xl">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3.5 py-1 text-[11px] font-extrabold uppercase tracking-wider text-[#FFD3B0] backdrop-blur-xs">
-              <Sparkles className="size-3.5" />
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-0.5 sm:px-3.5 sm:py-1 text-[10px] sm:text-[11px] font-extrabold uppercase tracking-wider text-[#FFD3B0] backdrop-blur-xs">
+              <Sparkles className="size-3 sm:size-3.5" />
               PAWLAND CARE • HOME SERVICE &amp; KLINIK
             </span>
-            <h1 className="mt-3 text-[28px] sm:text-[38px] font-extrabold leading-[1.12] tracking-tight">
+            <h1 className="mt-2 sm:mt-3 text-[22px] sm:text-[38px] font-extrabold leading-[1.15] tracking-tight">
               Booking Home Grooming &amp; Dokter Hewan Profesional
             </h1>
-            <p className="mt-3 text-[14px] sm:text-[15.5px] leading-relaxed text-white/90">
+            <p className="mt-2 sm:mt-3 text-[12.5px] sm:text-[15.5px] leading-relaxed text-white/90">
               Solusi perawatan bulu higienis, mandi terapi anti-jamur, hingga
               konsultasi &amp; kunjungan dokter hewan langsung ke rumah Anda se-Jabodetabek.
             </p>
 
             {/* Quick Stats */}
-            <div className="mt-6 grid grid-cols-3 gap-4 max-w-md border-t border-white/15 pt-5">
+            <div className="mt-4 sm:mt-6 grid grid-cols-3 gap-3 sm:gap-4 max-w-md border-t border-white/15 pt-3.5 sm:pt-5">
               <div>
-                <p className="font-display text-[22px] sm:text-[26px] font-extrabold text-[#FFD3B0]">
+                <p className="font-display text-[19px] sm:text-[26px] font-extrabold text-[#FFD3B0]">
                   100%
                 </p>
-                <p className="text-[11.5px] text-white/80">Alat Steril UV</p>
+                <p className="text-[11px] sm:text-[11.5px] text-white/80">Alat Steril UV</p>
               </div>
               <div>
-                <p className="font-display text-[22px] sm:text-[26px] font-extrabold text-[#FFD3B0]">
+                <p className="font-display text-[19px] sm:text-[26px] font-extrabold text-[#FFD3B0]">
                   14.800+
                 </p>
-                <p className="text-[11.5px] text-white/80">Anabul Tertangani</p>
+                <p className="text-[11px] sm:text-[11.5px] text-white/80">Anabul Tertangani</p>
               </div>
               <div>
-                <p className="font-display text-[22px] sm:text-[26px] font-extrabold text-[#FFD3B0]">
+                <p className="font-display text-[19px] sm:text-[26px] font-extrabold text-[#FFD3B0]">
                   4.9 / 5
                 </p>
-                <p className="text-[11.5px] text-white/80">Kepuasan Pemilik</p>
+                <p className="text-[11px] sm:text-[11.5px] text-white/80">Kepuasan Pemilik</p>
               </div>
             </div>
           </div>
@@ -336,30 +336,31 @@ export default function LayananPageView() {
           </div>
 
           {/* Toggle Pills: Grooming vs Dokter Hewan */}
-          <div className="inline-grid grid-cols-2 rounded-full border border-[#E5E7EB] bg-[#F8FAFC] p-1.5 shadow-2xs">
+          <div className="grid w-full md:w-auto grid-cols-2 rounded-full border border-[#E5E7EB] bg-[#F8FAFC] p-1 sm:p-1.5 shadow-2xs">
             <button
               type="button"
               onClick={() => switchTab("grooming")}
-              className={`inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-[13px] font-extrabold transition ${
+              className={`inline-flex items-center justify-center gap-1.5 sm:gap-2 rounded-full px-3 sm:px-5 py-2 sm:py-2.5 text-[12px] sm:text-[13px] font-extrabold transition ${
                 activeTab === "grooming"
                   ? "bg-[#1250B5] text-white shadow"
                   : "text-[#4B5563] hover:text-[#111827]"
               }`}
             >
-              <Home className="size-4" />
+              <Home className="size-3.5 sm:size-4 shrink-0" />
               <span>Home Grooming</span>
             </button>
             <button
               type="button"
               onClick={() => switchTab("vet")}
-              className={`inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-[13px] font-extrabold transition ${
+              className={`inline-flex items-center justify-center gap-1.5 sm:gap-2 rounded-full px-3 sm:px-5 py-2 sm:py-2.5 text-[12px] sm:text-[13px] font-extrabold transition ${
                 activeTab === "vet"
                   ? "bg-[#FF6B00] text-white shadow"
                   : "text-[#4B5563] hover:text-[#111827]"
               }`}
             >
-              <Stethoscope className="size-4" />
-              <span>Tanya &amp; Kunjungan Dokter</span>
+              <Stethoscope className="size-3.5 sm:size-4 shrink-0" />
+              <span className="sm:hidden">Dokter Hewan</span>
+              <span className="hidden sm:inline">Tanya &amp; Kunjungan Dokter</span>
             </button>
           </div>
         </div>
