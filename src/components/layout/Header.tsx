@@ -115,6 +115,8 @@ export default function Header() {
 
   const isLayananActive =
     pathname === "/layanan" || pathname.startsWith("/layanan/");
+  const isOrdersActive =
+    pathname === "/lacak-pesanan" || pathname.startsWith("/lacak-pesanan/");
 
   const allSearchMatches = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -235,21 +237,21 @@ export default function Header() {
       <header className="sticky top-0 z-40 w-full bg-white shadow-[0_4px_18px_rgba(10,29,66,0.08)]">
         {/* 02 Main Brand Header */}
         <div className="bg-[#1250B5]">
-          <div className="mx-auto flex max-w-[1440px] flex-wrap lg:flex-nowrap items-center justify-between gap-2 sm:gap-4 lg:gap-6 px-3.5 sm:px-6 py-2 sm:py-2.5 lg:h-[86px] lg:py-0">
+          <div className="mx-auto flex max-w-[1440px] flex-wrap lg:flex-nowrap items-center justify-between gap-x-1.5 gap-y-2 sm:gap-4 lg:gap-6 px-3 sm:px-6 py-2 sm:py-2.5 lg:h-[86px] lg:py-0">
             {/* Brand Logo + Mobile Hamburger */}
-            <div className="flex items-center gap-2 sm:gap-3 shrink-0">
+            <div className="flex items-center gap-1.5 sm:gap-3 shrink-0">
               <button
                 type="button"
                 onClick={() => setMobileMenuOpen(true)}
-                className="inline-flex lg:hidden size-9 items-center justify-center rounded-full bg-[#0C3B8A] text-white hover:bg-[#0A1D42] transition"
+                className="inline-flex lg:hidden size-9 items-center justify-center rounded-full bg-[#0C3B8A] text-white hover:bg-[#0A1D42] active:scale-95 transition touch-manipulation"
                 aria-label="Buka menu navigasi"
               >
-                <Menu className="size-[19px]" />
+                <Menu className="size-[19px] pointer-events-none" />
               </button>
 
               <Link
                 href="/"
-                className="group relative flex h-[40px] w-[108px] sm:h-[54px] sm:w-[146px] items-center justify-center overflow-hidden rounded-[9px] sm:rounded-[10px] bg-white shadow-sm ring-1 ring-white/20 transition-transform hover:scale-[1.02]"
+                className="group relative flex h-[36px] w-[96px] xs:h-[40px] xs:w-[108px] sm:h-[54px] sm:w-[146px] items-center justify-center overflow-hidden rounded-[9px] sm:rounded-[10px] bg-white shadow-sm ring-1 ring-white/20 transition-transform hover:scale-[1.02]"
               >
                 <Image
                   src="/images/pawland-logo.png"
@@ -257,7 +259,7 @@ export default function Header() {
                   width={126}
                   height={84}
                   preload
-                  className="h-[58px] sm:h-[80px] w-auto object-contain"
+                  className="h-[52px] xs:h-[58px] sm:h-[80px] w-auto object-contain"
                 />
               </Link>
             </div>
@@ -425,16 +427,16 @@ export default function Header() {
             </div>
 
             {/* Header Actions */}
-            <div className="order-2 lg:order-3 flex items-center gap-1 sm:gap-3.5 lg:gap-5 shrink-0">
+            <div className="order-2 lg:order-3 relative z-10 flex items-center gap-0.5 xs:gap-1 sm:gap-3.5 lg:gap-5 shrink-0">
               {/* Mobile Compact Location Pill */}
               <button
                 type="button"
                 onClick={() => setLocationModalOpen(true)}
-                className="inline-flex sm:hidden items-center gap-1 rounded-full bg-[#0C3B8A] px-2.5 py-1 text-[10.5px] font-bold text-white ring-1 ring-white/15"
+                className="inline-flex sm:hidden items-center gap-1 rounded-full bg-[#0C3B8A] px-2 py-1 text-[10px] xs:text-[10.5px] font-bold text-white ring-1 ring-white/15 active:scale-95 touch-manipulation"
                 aria-label="Pilih area pengiriman"
               >
-                <MapPin className="size-3 text-[#FF8A3D] shrink-0" />
-                <span className="max-w-[78px] truncate">
+                <MapPin className="size-3 text-[#FF8A3D] shrink-0 pointer-events-none" />
+                <span className="max-w-[64px] xs:max-w-[78px] truncate">
                   {cityLabel.replace("Jakarta ", "Jkt ")}
                 </span>
               </button>
@@ -489,13 +491,24 @@ export default function Header() {
               {/* Orders / Track Shipment Icon Button */}
               <Link
                 href="/lacak-pesanan"
+                prefetch={true}
+                onClick={() => {
+                  setSearchFocused(false);
+                  setHoveredMenu(null);
+                  setMobileMenuOpen(false);
+                }}
                 title="Pesanan Saya & Cek Pengiriman"
                 aria-label="Pesanan Saya & Cek Pengiriman"
-                className="relative flex size-9 sm:size-10 items-center justify-center rounded-full text-white hover:bg-white/10 transition"
+                aria-current={isOrdersActive ? "page" : undefined}
+                className={`relative z-10 flex size-10 shrink-0 cursor-pointer items-center justify-center rounded-full text-white transition active:scale-95 touch-manipulation ${
+                  isOrdersActive
+                    ? "bg-white/25 ring-2 ring-emerald-400"
+                    : "hover:bg-white/10 active:bg-white/20"
+                }`}
               >
-                <Package className="size-[19px] sm:size-[22px]" />
+                <Package className="size-[20px] sm:size-[22px] pointer-events-none" />
                 {activeOrdersCount > 0 && (
-                  <span className="absolute -right-0.5 top-0 flex h-4 min-w-[16px] sm:h-[18px] sm:min-w-[18px] items-center justify-center rounded-full bg-emerald-500 px-1 text-[9.5px] sm:text-[10px] font-extrabold text-white shadow ring-2 ring-[#1250B5]">
+                  <span className="pointer-events-none absolute right-0 top-0.5 flex h-4 min-w-[16px] sm:h-[18px] sm:min-w-[18px] items-center justify-center rounded-full bg-emerald-500 px-1 text-[9.5px] sm:text-[10px] font-extrabold text-white shadow ring-2 ring-[#1250B5]">
                     {activeOrdersCount}
                   </span>
                 )}
@@ -505,16 +518,16 @@ export default function Header() {
               <button
                 type="button"
                 onClick={handleOpenWishlist}
-                className="relative flex size-9 sm:size-10 items-center justify-center rounded-full text-white hover:bg-white/10 transition"
+                className="relative z-10 flex size-10 shrink-0 cursor-pointer items-center justify-center rounded-full text-white hover:bg-white/10 active:scale-95 active:bg-white/20 transition touch-manipulation"
                 aria-label="Lihat Wishlist"
               >
                 <Heart
-                  className={`size-[19px] sm:size-[22px] ${
+                  className={`size-[20px] sm:size-[22px] pointer-events-none ${
                     wishlistCount > 0 ? "fill-[#FF6B00] text-[#FF6B00]" : ""
                   }`}
                 />
                 {wishlistCount > 0 && (
-                  <span className="absolute -right-0.5 top-0 flex h-4 min-w-[16px] sm:h-[18px] sm:min-w-[18px] items-center justify-center rounded-full bg-white px-1 text-[9.5px] sm:text-[10px] font-extrabold text-[#1250B5] shadow">
+                  <span className="pointer-events-none absolute right-0 top-0.5 flex h-4 min-w-[16px] sm:h-[18px] sm:min-w-[18px] items-center justify-center rounded-full bg-white px-1 text-[9.5px] sm:text-[10px] font-extrabold text-[#1250B5] shadow">
                     {wishlistCount}
                   </span>
                 )}

@@ -94,9 +94,9 @@ export default function OrderTrackingView() {
   }
 
   return (
-    <div className="mx-auto w-full max-w-[1440px] px-4 sm:px-6 py-5 sm:py-8">
+    <div className="mx-auto w-full max-w-[1440px] px-3.5 sm:px-6 py-4 sm:py-8">
       {/* Breadcrumb */}
-      <nav aria-label="Breadcrumb" className="mb-4 flex items-center gap-1.5 text-[12.5px]">
+      <nav aria-label="Breadcrumb" className="mb-3 sm:mb-4 flex items-center gap-1.5 text-[12px] sm:text-[12.5px]">
         <Link href="/" className="font-semibold text-[#6B7280] hover:text-[#1250B5]">
           Beranda
         </Link>
@@ -105,17 +105,17 @@ export default function OrderTrackingView() {
       </nav>
 
       {/* Top Search Banner */}
-      <section className="mb-8 rounded-[16px] bg-gradient-to-r from-[#0A1D42] via-[#1250B5] to-[#175FD4] px-6 py-8 sm:px-11 text-white shadow-md">
-        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+      <section className="mb-6 sm:mb-8 rounded-[14px] sm:rounded-[16px] bg-gradient-to-r from-[#0A1D42] via-[#1250B5] to-[#175FD4] px-4 py-5 sm:px-11 sm:py-8 text-white shadow-md">
+        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 sm:gap-6">
           <div className="max-w-xl">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-[#FF6B00] px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider">
-              <Truck className="size-3.5" />
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-[#FF6B00] px-3 py-0.5 sm:py-1 text-[10px] sm:text-[11px] font-extrabold uppercase tracking-wider">
+              <Truck className="size-3 sm:size-3.5" />
               LIVE ORDER TRACKER
             </span>
-            <h1 className="mt-2.5 text-[26px] sm:text-[34px] font-extrabold leading-tight">
+            <h1 className="mt-2 sm:mt-2.5 text-[21px] sm:text-[34px] font-extrabold leading-tight">
               Lacak Pengiriman Pesanan Anabul
             </h1>
-            <p className="mt-1.5 text-[14px] text-white/85">
+            <p className="mt-1 sm:mt-1.5 text-[12.5px] sm:text-[14px] text-white/85">
               Pantau posisi kurir instan 2 jam atau status pengemasan gudang secara
               real-time.
             </p>
@@ -125,17 +125,17 @@ export default function OrderTrackingView() {
             onSubmit={handleLookup}
             className="flex w-full lg:w-[400px] items-center rounded-full bg-white p-1.5 shadow-lg"
           >
-            <Search className="ml-3 size-4.5 text-[#6B7280] shrink-0" />
+            <Search className="ml-2.5 sm:ml-3 size-4 sm:size-4.5 text-[#6B7280] shrink-0" />
             <input
               type="text"
               value={queryId}
               onChange={(e) => setQueryId(e.target.value)}
               placeholder="Nomor pesanan (misal: PWL-2026-7901)"
-              className="flex-1 bg-transparent px-3 py-2 text-[13px] font-bold text-[#111827] focus:outline-none"
+              className="min-w-0 flex-1 bg-transparent px-2.5 sm:px-3 py-1.5 sm:py-2 text-[12.5px] sm:text-[13px] font-bold text-[#111827] focus:outline-none"
             />
             <button
               type="submit"
-              className="rounded-full bg-[#FF6B00] px-5 py-2 text-[12.5px] font-extrabold text-white hover:bg-[#D94E00] transition"
+              className="shrink-0 rounded-full bg-[#FF6B00] px-4 sm:px-5 py-2 text-[12px] sm:text-[12.5px] font-extrabold text-white hover:bg-[#D94E00] transition"
             >
               Lacak
             </button>
