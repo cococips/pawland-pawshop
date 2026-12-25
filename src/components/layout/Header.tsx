@@ -502,7 +502,7 @@ export default function Header() {
                 aria-current={isOrdersActive ? "page" : undefined}
                 className={`relative z-10 flex size-10 shrink-0 cursor-pointer items-center justify-center rounded-full text-white transition active:scale-95 touch-manipulation ${
                   isOrdersActive
-                    ? "bg-white/25 ring-2 ring-emerald-400"
+                    ? "bg-white/15"
                     : "hover:bg-white/10 active:bg-white/20"
                 }`}
               >
